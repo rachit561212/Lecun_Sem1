@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Forms</title>
+</head>
+<body>
+    <h2>We are learning forms today</h2>
+    <form action="/register" >
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Rachit"  name="name" required minlength="2" maxlength="50"/>
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="ABC@gmail.com" name="email" value="@gmail.com" maxlength="100"/>
+        <br>
+        <br>
+        <label for="number">Number:</label>
+        <input type="number" id="number" placeholder="9999999999" name="number" min="0" max="150"/>
+        <br>
+        <br>
+        <label for="dob">Date of Birth:</label>
+        <input type="datetime-local" id="dob" placeholder="1990-01-01T00:00:00" name="dob"/>
+        <br>
+        <br>
+        <label>Male</label>
+        <input type="radio" value="XYZ" name="gender"/>
+        <br>
+        <label>Female</label>
+        <input type="radio" value="ABC" name="gender"/>
+        <br>
+        <label>G1</label>
+        <input type="checkbox" value="XYZ" name="guild"/>
+        <br>
+        <label>G2</label>
+        <input type="checkbox" value="ABC" name="guild"/>
+        <br>
+        <label>G3</label>
+        <input type="checkbox" value="XYZ" name="guild"/>
+        <br>
+        <label>G4</label>
+        <input type="checkbox" value="ABC" name="guild"/>
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="ABCXYZ12$$" name="password"/>
+        <br>
+        <br>
+        <label for="color">Colour</label>
+        <input type="color" id="color" placeholder="Color" name="color"/>
+        <br>
+        <br>
+        <button type="reset">Reset</button>
+        <br>
+        <button type="submit">Submit</button>
+        <br>
+        <input  type="submit" value="Submit"/>
+    </form>
+</body>
+</html>

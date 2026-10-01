@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.item-1{
+    background-color: orange;
+    height: 300px;
+    width: 500px;
+}
+
+.item-2{
+    background-color: blue;
+    height: 300px;
+    width: 60%;
+}
+
+.item-3{
+    background-color: yellow;
+    height: 300px;
+    width: 60vw;
+}
+
+body{
+    width: 1800px;
+    
+}

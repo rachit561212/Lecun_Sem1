@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    color: green;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2{
+    color:red
+}
+
+h2{
+    color:orange;
+}
+
+p{
+    color:grey;
+}
+div
+{
+    padding: 40px;
+    border: 40px solid yellow;
+    background-color: aqua;
+    margin: 20px auto;
+    color:green;
+    width:200px;
+}
+.bgblack{
+    background-color: brown;
+}

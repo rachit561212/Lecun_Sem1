@@ -1,0 +1,44 @@
+/* div{ */
+    /* margin: 40px 80px; 
+     margin: 40px 80px 120px; 
+    margin: 40px 80px 120px 100px;
+
+    border: 5px solid black;
+
+    padding: 40px;
+
+    background-color: crimson;
+    width:200px;
+    height:100px;
+    } */
+
+.item-1{
+    margin: 40px auto; 
+      margin: 40px 80px 120px; 
+    margin: 40px 80px 120px 100px; 
+
+    border: 5px solid black;
+
+    padding: 40px;
+
+    background-color: crimson;
+    width:200px;
+    height:100px; 
+
+     }
+ .item-2{
+    margin: 40px auto; 
+      margin: 40px 80px 120px; 
+    margin: 40px 80px 120px 100px; 
+
+     border: 5px solid black;
+
+    padding: 40px;
+
+    background-color: crimson;
+    width:290px;
+    height:190px;
+
+    box-sizing: border-box;
+     }  
+

@@ -1,0 +1,12 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+div{
+    height: 750px;
+    width:1280px;
+    padding: 50px;
+    background-color: lime;
+    color: yellow;
+}
