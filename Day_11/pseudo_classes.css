@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    border-bottom: 1px solid lightgrey;
+    background-color: black;
+}
+h2{
+    display: flex;
+    align-items: center;
+    color: aqua;
+}
+button{
+    padding: 8px 12px;
+    color:blue;
+    background-color: orange;
+    border-radius: 5px;
+    border: 1px solid grey;
+    font-size: 20px;
+    cursor: pointer;
+}
+nav{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    color: green;
+}
+button:hover{
+    background-color: white;
+    transition-property: all;
+    transition-duration: 0.3s;
+
+    scale:1.05
+}
+
+button:active {
+    scale: 0.8;
+}
